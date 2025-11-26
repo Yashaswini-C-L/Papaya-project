@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Papaya – Nutrition & Benefits</title>
+    <style>
+        :root {
+            --papaya: #ff9f45;
+            --papaya-dark: #f37521;
+            --green: #2e7d32;
+            --bg: #fffaf4;
+            --text: #333;
+            --card-bg: #ffffff;
+            --muted: #666;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--papaya-dark), var(--green));
+            color: #fff;
+            padding: 1.8rem 1.5rem 1.2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 1.7rem;
+            margin-bottom: 0.4rem;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            margin-bottom: 0.2rem;
+            font-weight: 500;
+        }
+
+        header p {
+            font-size: 0.9rem;
+            margin-bottom: 0.1rem;
+        }
+
+        .team-box {
+            margin-top: 0.8rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 0.8rem 1rem;
+            display: inline-block;
+            text-align: left;
+        }
+
+        #nutrition {
+            width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+            border-radius: 16px;
+        }
+
+        .team-box h3 {
+            font-size: 0.95rem;
+            margin-bottom: 0.3rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .team-box ul {
+            list-style: none;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 3rem;
+        }
+
+        section {
+            margin-bottom: 2.3rem;
+        }
+
+        h2.section-title {
+            font-size: 1.6rem;
+            margin-bottom: 0.9rem;
+            color: var(--green);
+            position: relative;
+            display: inline-block;
+        }
+
+        h2.section-title::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -0.25rem;
+            width: 60%;
+            height: 3px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--papaya), transparent);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 0.8rem 0 0.4rem;
+            color: var(--papaya-dark);
+        }
+
+        p {
+            margin-bottom: 0.6rem;
+            font-size: 0.97rem;
+        }
+
+        ul {
+            margin: 0.2rem 0 0.6rem 1.2rem;
+            font-size: 0.95rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+            padding: 1.3rem 1.2rem;
+            margin-bottom: 1.1rem;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .hero-image,
+        .section-image {
+            width: 100%;
+            border-radius: 16px;
+            display: block;
+            object-fit: cover;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-image {
+            max-height: 380px;
+
+        }
+
+        .small-note {
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin-top: 0.3rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .recipes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.3rem;
+            margin-top: 1rem;
+        }
+
+        .recipe-card img {
+            width: 100%;
+            border-radius: 14px;
+            margin-bottom: 0.6rem;
+            object-fit: cover;
+            max-height: 210px;
+        }
+
+        .figure-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 1rem;
+            margin: 0.8rem 0 0.8rem;
+        }
+
+        figure {
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            border-radius: 14px;
+            object-fit: cover;
+            max-height: 190px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        figcaption {
+            margin-top: 0.35rem;
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+
+        .tip {
+            border-left: 4px solid var(--papaya-dark);
+            padding: 0.6rem 0.9rem;
+            background: #fff3e6;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            margin-top: 0.8rem;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            padding: 1.2rem 0 1.8rem;
+            color: var(--muted);
+        }
+
+        @media (max-width: 720px) {
+            header {
+                padding: 1.5rem 1.1rem 1.2rem;
+            }
+
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+            main {
+                padding-inline: 1.1rem;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- COLLEGE / PROJECT HEADER -->
+    <header>
+        <h1>Navkis College of Engineering, Hassan</h1>
+        <h2>Department of Artificial Intelligence &amp; Machine Learning (AIML)</h2>
+        <p>Plantation activity: Papaya – Nutrition, Benefits &amp; Uses</p>
+
+        <div class="team-box">
+            <h3>Project Details</h3>
+            <p><strong>HOD:</strong> Dr. Sathisha M S</p>
+            <p><strong>Faculty Incharge:</strong> Ms. Usha T R</p>
+            <br />
+            <p><strong>Team Members:</strong></p>
+            <ul>
+                <li>4YG24AI022 - Likhitha P Raj</li>
+                <li>4YG24AI034 - Navaneet MM</li>
+                <li>4YG24AI047 - Rohan Gowda</li>
+                <li>4YG24AI060 - Yashaswini C L</li>
+                <li>BEAI001 - Kusumarani P</li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- ABOUT PAPAYA -->
+        <section id="about">
+            <h2 class="section-title">About Papaya</h2>
+            <div class="two-column">
+                <div>
+                    <p>
+                        Papaya is a tropical fruit known for its sweet flavor, soft orange
+                        flesh, and black edible seeds. It comes from the papaya tree
+                        (<em>Carica papaya</em>).
+                    </p>
+                    <p>
+                        <em>Carica papaya</em> is native to Central America but is now grown
+                        in most warm climates worldwide. The fruit is valued as a
+                        <strong>functional food</strong> because of its enzymes, vitamins,
+                        antioxidants, and fiber.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Why Papaya Is Special</h3>
+                    <ul>
+                        <li>Contains the digestive enzyme <strong>papain</strong>.</li>
+                        <li>Rich in vitamin C, vitamin A, and beta-carotene.</li>
+                        <li>Good for digestion, immunity, heart, and eye health.</li>
+                        <li>Used in cooking, skincare, and traditional medicine.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- GIVEN NUTRITION PHOTO - PLACE BEFORE HEALTH BENEFITS -->
+        <section id="nutrition-photo">
+            <h2 class="section-title">Papaya Nutrition</h2>
+            <!-- 🔁 Replace src with the filename of the given nutrition image -->
+            <img src="./nutritionalchart.jpg" alt="Papaya nutrition infographic" id="nutrition" class="hero-image" />
+            <p class="small-note">
+                Nutrition values shown are per 100 g serving of papaya (USDA reference).
+            </p>
+        </section>
+
+        <!-- HEALTH BENEFITS -->
+        <section id="health-benefits">
+            <h2 class="section-title">Health Benefits</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>1. Digestion Support</h3>
+                    <p>
+                        Papaya contains the enzyme <strong>papain</strong>, which helps
+                        break down proteins and supports easier digestion. Papain is also
+                        used in many digestive enzyme supplements.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>2. Anti-Inflammatory &amp; Antioxidant</h3>
+                    <p>
+                        Papaya is rich in carotenoids, especially
+                        <strong>lycopene</strong>, which help reduce oxidative stress and
+                        inflammation in the body.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>3. Immune Support</h3>
+                    <p>
+                        Thanks to its very high <strong>vitamin C</strong> levels, papaya
+                        boosts the immune system and helps protect against infections.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>4. Heart Health</h3>
+                    <p>
+                        Fiber and antioxidants in papaya can help lower cholesterol and
+                        support a healthy heart. Potassium also helps maintain normal blood
+                        pressure.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>5. Eye Health</h3>
+                    <p>
+                        Papaya is rich in <strong>vitamin A</strong> and
+                        <strong>beta-carotene</strong>, which are important for good
+                        vision and eye protection.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKIN BENEFITS -->
+        <section id="skin">
+            <h2 class="section-title">Benefits for Skin</h2>
+            <div class="card">
+                <p>
+                    Papaya is widely used in skincare products because of its natural
+                    enzymes and vitamins. Eating papaya and using it in face masks can
+                    improve overall skin health.
+                </p>
+
+                <h3>How It Helps Your Skin</h3>
+                <ul>
+                    <li>
+                        <strong>Natural Exfoliation:</strong> Papain gently removes dead
+                        skin cells.
+                    </li>
+                    <li>
+                        <strong>Brightening:</strong> Vitamin C promotes glow and reduces
+                        dark spots.
+                    </li>
+                    <li>
+                        <strong>Anti-Aging:</strong> Lycopene helps fight wrinkles and
+                        oxidative stress.
+                    </li>
+                    <li>
+                        <strong>Acne Reduction:</strong> Enzymes help unclog pores and
+                        reduce inflammation.
+                    </li>
+                    <li>
+                        <strong>Hydration:</strong> Papaya is naturally moisturizing when
+                        used in masks.
+                    </li>
+                </ul>
+
+                <h3>Simple Papaya Face Mask</h3>
+                <ul>
+                    <li>Mash 2 tbsp ripe papaya.</li>
+                    <li>Mix with 1 tsp honey.</li>
+                    <li>Apply on clean face for 10 minutes.</li>
+                    <li>Rinse with lukewarm water.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- WEIGHT LOSS -->
+        <section id="weight-loss">
+            <h2 class="section-title">Benefits for Weight Loss</h2>
+            <div class="card">
+                <p>Papaya is excellent for weight management because it is:</p>
+                <ul>
+                    <li><strong>Low in calories</strong> but rich in fiber.</li>
+                    <li>
+                        <strong>Good for digestion</strong>, which reduces bloating and
+                        discomfort.
+                    </li>
+                    <li>
+                        <strong>Sweet but natural</strong>, helping to control sugar
+                        cravings.
+                    </li>
+                    <li>
+                        <strong>Rich in vitamin C</strong> and enzymes that support
+                        metabolism.
+                    </li>
+                    <li>
+                        <strong>Filling</strong>, so it keeps you full longer and prevents
+                        overeating.
+                    </li>
+                </ul>
+                <div class="tip">
+                    <strong>Tip:</strong> Eat papaya as a mid-morning or evening snack for
+                    a light and healthy option.
+                </div>
+            </div>
+        </section>
+
+        <!-- TYPES OF PAPAYA -->
+        <section id="types">
+            <h2 class="section-title">Types of Papaya</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Hawaiian (Solo)</h3>
+                    <ul>
+                        <li>Small and pear-shaped.</li>
+                        <li>Very sweet orange flesh.</li>
+                        <li>Commonly sold in supermarkets.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Mexican Papaya</h3>
+                    <ul>
+                        <li>Much larger than Hawaiian types.</li>
+                        <li>Milder flavor.</li>
+                        <li>Available in red or yellow varieties.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CULINARY USES -->
+        <section id="culinary">
+            <h2 class="section-title">Culinary Uses</h2>
+            <div class="card">
+                <h3>When Ripe (orange flesh)</h3>
+                <ul>
+                    <li>Eaten fresh as fruit.</li>
+                    <li>Blended into smoothies.</li>
+                    <li>Added to fruit salads.</li>
+                    <li>Used in desserts.</li>
+                    <li>Topping for yogurt or oatmeal.</li>
+                </ul>
+
+                <h3>When Unripe (green papaya)</h3>
+                <ul>
+                    <li>
+                        Used as a vegetable in dishes such as
+                        <em>Som Tam</em> (Thai green papaya salad).
+                    </li>
+                </ul>
+
+                <h3>Papaya Seeds</h3>
+                <ul>
+                    <li>Edible with a peppery taste.</li>
+                    <li>Used in salad dressings or ground as a spice.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- RECIPES + PAPAYA TREE / FRUIT / SMOOTHIE PHOTOS -->
+        <section id="recipes">
+            <h2 class="section-title">Papaya Recipes</h2>
+
+            <!-- IMAGE GALLERY: Papaya tree, fruit, smoothie -->
+            <div class="figure-grid">
+                <!-- 🔁 Change file names to your images -->
+                <figure>
+                    <img src="./papayatree.webp" alt="Papaya tree with fruits" />
+                    <figcaption>Papaya Tree</figcaption>
+                </figure>
+                <figure>
+                    <img src="./papaya.jpg" alt="Ripe papaya fruit" />
+                    <figcaption>Ripe Papaya Fruit</figcaption>
+                </figure>
+                <figure>
+                    <img src="./smoothiebowl.jpg" alt="Papaya smoothie" />
+                    <figcaption>Refreshing Papaya Smoothie</figcaption>
+                </figure>
+            </div>
+
+            <div class="recipes-grid">
+                <!-- Recipe 1: Smoothie -->
+                <article class="card recipe-card">
+                    <img src="./smoothiebowl2.jpg" alt="Glass of papaya smoothie" />
+                    <h3>1. Ripe Papaya Smoothie (Easy &amp; Healthy)</h3>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul>
+                        <li>1 cup ripe papaya (cubed)</li>
+                        <li>½ cup yogurt or milk</li>
+                        <li>Honey (optional)</li>
+                        <li>Ice cubes</li>
+                    </ul>
+                    <p><strong>Steps:</strong></p>
+                    <ul>
+                        <li>Add all ingredients to a blender.</li>
+                        <li>Blend until smooth and creamy.</li>
+                        <li>Serve immediately while cold.</li>
+                    </ul>
+                </article>
+
+                <!-- Recipe 2: Thai Green Papaya Salad WITH PHOTO -->
+                <article class="card recipe-card" id="thai-salad">
+                    <!-- 🔁 Thai green papaya salad photo here -->
+                    <img src="./thaisalad.webp" alt="Thai green papaya salad" />
+                    <h3>2. Thai Green Papaya Salad</h3>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul>
+                        <li>Shredded green papaya</li>
+                        <li>Tomatoes, sliced</li>
+                        <li>Lime juice</li>
+                        <li>Chili (to taste)</li>
+                        <li>Garlic</li>
+                        <li>Soy sauce or fish sauce</li>
+                        <li>Peanuts</li>
+                        <li>A little sugar</li>
+                    </ul>
+                    <p><strong>Steps:</strong></p>
+                    <ul>
+                        <li>Lightly crush chili and garlic in a bowl.</li>
+                        <li>Add shredded green papaya and tomato slices.</li>
+                        <li>
+                            Mix in lime juice, soy/fish sauce, and a little sugar; toss well.
+                        </li>
+                        <li>Top with crushed peanuts and serve fresh.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- CHOOSING & STORING -->
+        <section id="tips">
+            <h2 class="section-title">Choosing &amp; Storing Papaya</h2>
+            <div class="card">
+                <h3>How to Choose a Good Papaya</h3>
+                <ul>
+                    <li>Look for yellowing skin – this means it is ripening.</li>
+                    <li>The fruit should yield slightly to gentle pressure.</li>
+                    <li>Avoid papayas with sunken spots, mold, or large bruises.</li>
+                </ul>
+
+                <h3>How to Store</h3>
+                <ul>
+                    <li><strong>Unripe:</strong> Keep at room temperature.</li>
+                    <li>
+                        <strong>Ripe:</strong> Store in the refrigerator and eat within 2–3
+                        days.
+                    </li>
+                    <li>
+                        <strong>Cut papaya:</strong> Refrigerate in an airtight container.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- FUN FACTS -->
+        <section id="fun-facts">
+            <h2 class="section-title">Fun Facts</h2>
+            <div class="card">
+                <ul>
+                    <li>
+                        Papaya was once called the “fruit of the angels” by Christopher
+                        Columbus.
+                    </li>
+                    <li>
+                        Latex from unripe papaya is used to tenderize meat in some culinary
+                        products.
+                    </li>
+                    <li>
+                        Papaya seeds contain compounds that are being studied for potential
+                        antimicrobial properties.
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; <span id="year"></span> Navkis College of Engineering, Hassan – AIML
+        Department
+    </footer>
+
+    <script>
+        // Automatically update year in footer
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
